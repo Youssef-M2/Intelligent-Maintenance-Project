@@ -128,6 +128,10 @@ Configure the following variables in `Dashboard.py`:
 - Final Year / PFE projects  
 
 ---
+## Dashboard
+<img width="2140" height="1039" alt="image" src="https://github.com/user-attachments/assets/391ec023-5240-4e46-97e4-7dc8ac40a416" />
+
+---
 
 ## 👤 Author
 
